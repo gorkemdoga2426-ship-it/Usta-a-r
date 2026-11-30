@@ -1,5 +1,8 @@
 {
   "name": "usta-cagir-backend",
+"engines": {
+  "node": "18.x"
+},
   "version": "2.0.0",
   "main": "server.js",
   "engines": { "node": ">=18" },
