@@ -1,0 +1,13 @@
+.map-box { width: 100%; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+.map-pin {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+.leaflet-container { background: #1a1a1d; }
